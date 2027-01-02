@@ -2,8 +2,8 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <Company>kevinrodriguez.io</Company>
-    <Authors>_@kevinrodriguez.io</Authors>
+    <Company>Stackoverthought</Company>
+    <Authors>Stackoverthought</Authors>
     <Copyright>MIT</Copyright>
     <PackageLicenseUrl>https://opensource.org/licenses/MIT</PackageLicenseUrl>
     <PackageProjectUrl>https://github.com/kevinrodriguez-io/light-reflector</PackageProjectUrl>
